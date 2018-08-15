@@ -1,6 +1,7 @@
 <script src="https://raw.githubusercontent.com/frappe/gantt/master/dist/frappe-gantt.min.js"></script>
 <link rel="stylesheet" href="https://raw.githubusercontent.com/frappe/gantt/master/dist/frappe-gantt.css">
 
+<script>
 var tasks = [
   {
     id: 'Task 1',
@@ -13,3 +14,4 @@ var tasks = [
   }
 ]
 var gantt = new Gantt("#gantt", tasks);
+</script>
