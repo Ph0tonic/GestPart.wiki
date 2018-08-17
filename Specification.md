@@ -1,5 +1,5 @@
 # Introduction
-The aim of this project realised during "HES d'été" is to create a webapp to manage a sheet of music. This app will allow users to upload there music score, find the one they want, print or send it.
+The aim of this project realised during "HES d'été" is to create a webapp to manage a sheet of music. This app will allow users to upload there music score, find the one they want, print or send it. Il will be realised using the framework Ruby on Rails.
 
 # Author
 - Bastien Wermeille
@@ -7,8 +7,8 @@ The aim of this project realised during "HES d'été" is to create a webapp to m
 # Deadline
 | Date | Target |
 |-|-|
-| 22.08.18 | Specifications |
-| 24.08.18 | Technical specification + HotSpot test |
+| 15.08.18 | Specifications |
+| 17.08.18 | Technical specification + HotSpot test |
 | 28.08.18 | Use case and sequence diagram & UML and class diagram |
 | 07.09.18 | Presentation + Deliverable |
 
